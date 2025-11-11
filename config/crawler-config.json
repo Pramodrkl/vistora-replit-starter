@@ -1,0 +1,7 @@
+{
+  "jdbcUrl": "jdbc:sqlite:sample.db",
+  "username": "",
+  "password": "",
+  "generateModelsTo": "generated-models",
+  "packageName": "com.example.generated"
+}
